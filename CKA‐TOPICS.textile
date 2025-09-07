@@ -12,6 +12,3 @@ YAML Topics:
 11.Pod Affinity
 12.Node Affinity
 12.Probes- Readiness/Startup/Liveness
-
-
-
